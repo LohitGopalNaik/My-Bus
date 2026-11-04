@@ -1,0 +1,8 @@
+{
+  "name": "My Bus",
+  "description": "Live bus tracking, interactive route schedules, driver location broadcasting, and transit admin management with real-time ETA calculation and dark mode.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
